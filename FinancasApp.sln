@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinancasApp.API", "FinancasApp.API\FinancasApp.API.csproj", "{8C57C294-DBFA-46B1-A58F-30375EA7BD69}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1 - PRESENTATION", "1 - PRESENTATION", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2 - APPLICATION", "2 - APPLICATION", "{116500F3-0722-4C9F-B98E-934DF43B6F4A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3 - DOMAIN", "3 - DOMAIN", "{93F3D914-F858-4867-9D7D-5D2950256A2B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4 - INFRASTRUCTURE", "4 - INFRASTRUCTURE", "{C50F8ECB-F87A-49FF-B972-F6673238086D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinancasApp.WEB", "FinancasApp.WEB\FinancasApp.WEB.csproj", "{391BFCCC-3638-42D9-9490-47AFEC01BAB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinancasApp.Domain", "FinancasApp.Domain\FinancasApp.Domain.csproj", "{1FF47219-BC13-4EB7-90C1-852786A0E088}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinancasApp.Infra.Data", "FinancasApp.Infra.Data\FinancasApp.Infra.Data.csproj", "{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C57C294-DBFA-46B1-A58F-30375EA7BD69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C57C294-DBFA-46B1-A58F-30375EA7BD69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C57C294-DBFA-46B1-A58F-30375EA7BD69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C57C294-DBFA-46B1-A58F-30375EA7BD69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{391BFCCC-3638-42D9-9490-47AFEC01BAB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{391BFCCC-3638-42D9-9490-47AFEC01BAB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{391BFCCC-3638-42D9-9490-47AFEC01BAB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{391BFCCC-3638-42D9-9490-47AFEC01BAB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FF47219-BC13-4EB7-90C1-852786A0E088}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FF47219-BC13-4EB7-90C1-852786A0E088}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FF47219-BC13-4EB7-90C1-852786A0E088}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FF47219-BC13-4EB7-90C1-852786A0E088}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8C57C294-DBFA-46B1-A58F-30375EA7BD69} = {116500F3-0722-4C9F-B98E-934DF43B6F4A}
+		{391BFCCC-3638-42D9-9490-47AFEC01BAB8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1FF47219-BC13-4EB7-90C1-852786A0E088} = {93F3D914-F858-4867-9D7D-5D2950256A2B}
+		{2A85C26B-2CB5-46F8-A1B1-C65A829E14D9} = {C50F8ECB-F87A-49FF-B972-F6673238086D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B37F2E7-D19C-4C4F-9930-0B2367FACE9E}
+	EndGlobalSection
+EndGlobal
